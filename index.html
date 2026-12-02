@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cleanova Digital | Websites for Small Cleaning Companies</title>
+<meta name="description" content="Cleanova Digital designs and builds professional, mobile-friendly websites for small cleaning companies in the USA and UK. Packages from $99.">
+<meta name="theme-color" content="#101C2C">
+<meta property="og:title" content="Cleanova Digital | Your Business. Our Digital Touch.">
+<meta property="og:description" content="Professional websites for small cleaning companies. Starter $99, Professional $149.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101C2C'/%3E%3Cpath d='M21 11a7 7 0 1 0 0 10' fill='none' stroke='%2335C7A0' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#101C2C;--mint:#35C7A0;--white:#fff;--light:#F1F5F9;--ink:#1e2b3d;--muted:#5b6778;--line:#dde4ec;--r:16px;
+--h:'Poppins','Segoe UI',Arial,sans-serif;--b:'Inter','Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--b);color:var(--ink);background:var(--white);line-height:1.65;font-size:1.0625rem}
+h1,h2,h3{font-family:var(--h);color:var(--navy);line-height:1.2;font-weight:600}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--mint);color:var(--navy);padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+section{padding:clamp(64px,9vw,112px) 0}
+.alt{background:var(--light)}
+h2{font-size:clamp(1.75rem,3.4vw,2.5rem);margin-bottom:14px;max-width:20ch}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:48px}
+.btn{display:inline-block;font-family:var(--h);font-weight:500;font-size:.98rem;padding:14px 26px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn-main{background:var(--mint);color:var(--navy)}
+.btn-main:hover{background:#2bb28f;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{border-color:var(--mint);color:var(--mint)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:#1b2f48}
+.btn-line{border-color:var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(16,28,44,.96);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--h);font-weight:600;color:#fff;text-decoration:none;font-size:1.15rem}
+.nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+.nav ul a{color:#cfd8e3;text-decoration:none;font-size:.95rem;transition:color .2s}
+.nav ul a:hover{color:var(--mint)}
+.nav .btn{padding:10px 20px;font-size:.9rem}
+.nav ul .btn{color:var(--navy)}
+.nav ul .btn:hover{color:var(--navy)}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:10px;color:#fff}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px 0;transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:clamp(56px,8vw,104px) 0}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem);font-weight:700;letter-spacing:-.02em;margin-bottom:20px}
+.hero p{color:#b9c6d6;max-width:48ch;margin-bottom:32px;font-size:1.12rem}
+.hero .tag{font-family:var(--h);color:var(--mint);font-weight:500;margin-bottom:18px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.note{margin-top:22px;font-size:.88rem;color:#8ea0b6}
+.browser{background:#fff;border-radius:18px;box-shadow:0 30px 60px rgba(0,0,0,.35);overflow:hidden;animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.bar{background:#e8edf3;padding:10px 14px;display:flex;gap:6px;align-items:center}
+.bar i{width:10px;height:10px;border-radius:50%;background:#c3ccd8}
+.bar b{margin-left:10px;flex:1;background:#fff;border-radius:6px;font:500 .72rem var(--b);color:#7a8798;padding:4px 10px}
+.mock{padding:22px;background:linear-gradient(180deg,#eefaf6,#fff)}
+.mock .m-nav{display:flex;justify-content:space-between;margin-bottom:26px}
+.mock .m-nav span{height:8px;width:60px;background:#cfe9e1;border-radius:4px}
+.mock h4{font:600 1.35rem var(--h);color:var(--navy);margin-bottom:8px}
+.mock p{color:#5b6778!important;font-size:.82rem;margin-bottom:14px!important}
+.mock .m-btn{display:inline-block;background:var(--mint);color:var(--navy);font:600 .8rem var(--h);padding:8px 16px;border-radius:999px}
+.mock .m-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.mock .m-row div{height:54px;background:#fff;border:1px solid var(--line);border-radius:10px}
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.two p+p{margin-top:16px}
+.facts{background:var(--navy);color:#fff;border-radius:var(--r);padding:32px}
+.facts h3{color:#fff;margin-bottom:16px;font-size:1.2rem}
+.facts li{list-style:none;padding:10px 0 10px 30px;position:relative;border-top:1px solid rgba(255,255,255,.12);color:#cfd8e3}
+.facts li:first-of-type{border:0}
+.facts li:before{content:"";position:absolute;left:0;top:18px;width:14px;height:8px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:var(--mint);box-shadow:0 14px 34px rgba(16,28,44,.08)}
+.card h3{font-size:1.15rem;margin:16px 0 8px}
+.card p{color:var(--muted);font-size:.98rem}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--navy);display:grid;place-items:center}
+.ico svg{width:22px;height:22px;stroke:var(--mint);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* portfolio */
+.demo{padding:0;overflow:hidden}
+.thumb{height:190px;padding:18px;position:relative}
+.thumb .hd{font:600 1rem var(--h);color:#fff;margin-bottom:6px}
+.thumb .ln{height:7px;border-radius:4px;background:rgba(255,255,255,.55);margin-bottom:7px;width:70%}
+.thumb .ln.s{width:45%}
+.thumb .pill{display:inline-block;margin-top:10px;background:#fff;font:600 .72rem var(--h);padding:6px 12px;border-radius:999px}
+.t1{background:linear-gradient(135deg,#0f7c68,#35C7A0)}.t1 .pill{color:#0f7c68}
+.t2{background:linear-gradient(135deg,#101C2C,#2f4b73)}.t2 .pill{color:#101C2C}
+.t3{background:linear-gradient(135deg,#3b6fd1,#7fb2f0)}.t3 .pill{color:#2c57a8}
+.badge{position:absolute;right:12px;top:12px;background:rgba(16,28,44,.85);color:#fff;font:500 .72rem var(--b);padding:4px 10px;border-radius:999px}
+.demo .body{padding:24px 28px 28px}
+.demo h3{font-size:1.1rem;margin-bottom:6px}
+.demo .body p{color:var(--muted);font-size:.96rem}
+.disc{margin-top:28px;color:var(--muted);font-size:.92rem;max-width:70ch}
+/* pricing */
+.price{display:flex;flex-direction:column}
+.price.hot{border:2px solid var(--mint);position:relative}
+.price .flag{position:absolute;top:-14px;left:28px;background:var(--mint);color:var(--navy);font:600 .78rem var(--h);padding:4px 14px;border-radius:999px}
+.amt{font:700 2.6rem var(--h);color:var(--navy);margin:10px 0 2px}
+.amt small{font:500 1rem var(--b);color:var(--muted)}
+.price h4{font:600 .95rem var(--h);margin:20px 0 8px;color:var(--navy)}
+.price ul{list-style:none;margin-bottom:10px}
+.price li{padding:5px 0 5px 26px;position:relative;font-size:.95rem;color:var(--ink)}
+.price li:before{content:"";position:absolute;left:2px;top:12px;width:11px;height:6px;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
+.price li.no{color:var(--muted)}
+.price li.no:before{border:0;content:"\2013";top:5px;left:4px;transform:none;color:#9aa6b6;width:auto;height:auto}
+.price .btn{margin-top:auto;text-align:center}
+.price .spacer{flex:1}
+.fine{margin-top:26px;color:var(--muted);font-size:.92rem;max-width:75ch}
+/* process */
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--mint);font:600 1rem var(--h);margin-bottom:14px}
+.steps h3{font-size:1.05rem;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.95rem}
+/* faq */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font:500 1.05rem var(--h);color:var(--navy);padding:18px 40px 18px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:6px;top:14px;font-size:1.5rem;color:var(--mint);transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);padding:0 0 20px;max-width:65ch}
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact .lead{color:#b9c6d6}
+.cbox{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:760px}
+.cb{border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:28px}
+.cb h3{color:#fff;font-size:1.1rem;margin-bottom:6px}
+.cb p{color:#b9c6d6;font-size:.95rem;margin-bottom:18px}
+.setup{margin-top:28px;font-size:.88rem;color:#8ea0b6;max-width:70ch}
+/* footer */
+footer{background:#0b1521;color:#9fb0c4;padding:56px 0 28px;font-size:.95rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:36px}
+footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+footer ul{list-style:none}
+footer li{margin:6px 0}
+footer a{text-decoration:none}
+footer a:hover{color:var(--mint)}
+.legal{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;font-size:.85rem}
+/* responsive */
+@media(max-width:900px){
+.hero .grid,.two,.fgrid{grid-template-columns:1fr}
+.burger{display:block}
+.nav ul{position:absolute;top:72px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 4% 24px;border-top:1px solid rgba(255,255,255,.1);display:none}
+.nav ul.open{display:flex}
+.nav ul li{width:100%}
+.nav ul a{display:block;padding:14px 0;font-size:1.02rem}
+.nav ul .btn{margin-top:10px;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#home" aria-label="Cleanova Digital home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#35C7A0"/><path d="M21 11a7 7 0 1 0 0 10" fill="none" stroke="#101C2C" stroke-width="3" stroke-linecap="round"/></svg>
+      Cleanova Digital
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn btn-main" href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="wrap grid">
+    <div>
+      <p class="tag">Your Business. Our Digital Touch.</p>
+      <h1>A professional website for your cleaning company.</h1>
+      <p>Cleanova Digital designs clear, mobile-friendly websites that help small cleaning businesses in the USA and UK look established and get found. Packages start at $99.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="#pricing">See packages</a>
+        <a class="btn btn-ghost" href="#portfolio">View demo projects</a>
+      </div>
+      <p class="note">Portfolio projects on this site are fictional demonstrations.</p>
+    </div>
+    <div class="browser" role="img" aria-label="Illustration of a sample cleaning company website">
+      <div class="bar"><i></i><i></i><i></i><b>sparklehome-demo.com</b></div>
+      <div class="mock">
+        <div class="m-nav"><span></span><span></span><span></span><span></span></div>
+        <h4>Spotless homes, every visit.</h4>
+        <p>Sample layout for a fictional cleaning company.</p>
+        <span class="m-btn">Request a quote</span>
+        <div class="m-row"><div></div><div></div><div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <h2>About Cleanova Digital</h2>
+      <p>Cleanova Digital is a website design and development agency focused on small cleaning companies. We keep websites simple, fast and easy for your customers to use.</p>
+      <p>Most cleaning businesses win work through trust. A tidy, professional site shows who you are, what you offer and how to book you, on any phone or computer.</p>
+      <p>We work remotely and serve clients in the USA and UK.</p>
+    </div>
+    <div class="facts">
+      <h3>What we focus on</h3>
+      <ul>
+        <li>Clear service pages that explain what you do</li>
+        <li>Layouts that work on phones, tablets and desktops</li>
+        <li>Easy ways for customers to call, message or email you</li>
+        <li>Plain-language communication and fixed package prices</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <h2>Our services</h2>
+    <p class="lead">Everything you need to get a dependable website online, built with clean, lightweight code.</p>
+    <div class="cards">
+      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><h3>Custom website development</h3><p>Websites designed around your brand and goals, written in clean code that loads quickly.</p></article>
+      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13M9 21v-6h6v6"/></svg></div><h3>Cleaning company websites</h3><p>Pages for your services, areas you cover and contact options, written with cleaning businesses in mind.</p></article>
+      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg></div><h3>Website redesign</h3><p>Refresh an outdated site with a modern look, clearer messaging and better mobile layout.</p></article>
+      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Mobile responsive development</h3><p>Every site is built to read and work well on phones, tablets and desktop screens.</p></article>
+      <article class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Basic on-page SEO</h3><p>Page titles, descriptions, headings and structure set up properly so search engines can understand your site.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="wrap">
+    <h2>Portfolio: demonstration projects</h2>
+    <p class="lead">These are fictional concepts we created to show our style. They are not real clients.</p>
+    <div class="cards">
+      <article class="card demo"><div class="thumb t1"><span class="badge">Fictional demo</span><div class="hd">SparkleHome Cleaning</div><div class="ln"></div><div class="ln s"></div><span class="pill">Request a quote</span></div><div class="body"><h3>Residential cleaning concept</h3><p>A friendly home-cleaning layout with services, service areas and a quote call to action.</p></div></article>
+      <article class="card demo"><div class="thumb t2"><span class="badge">Fictional demo</span><div class="hd">Northgate Commercial</div><div class="ln"></div><div class="ln s"></div><span class="pill">Book a site visit</span></div><div class="body"><h3>Office and commercial concept</h3><p>A professional, structured design for a business offering regular office cleaning.</p></div></article>
+      <article class="card demo"><div class="thumb t3"><span class="badge">Fictional demo</span><div class="hd">FreshStart Move-Out</div><div class="ln"></div><div class="ln s"></div><span class="pill">Check availability</span></div><div class="body"><h3>End-of-tenancy concept</h3><p>A bright, simple layout for move-in and move-out cleaning with clear service details.</p></div></article>
+    </div>
+    <p class="disc">All names, logos and content in these demos are invented for demonstration only and do not represent real businesses.</p>
+  </div>
+</section>
+
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <h2>Pricing packages</h2>
+    <p class="lead">Fixed prices, with what is included and what is not listed clearly.</p>
+    <div class="cards">
+      <article class="card price">
+        <h3>Starter</h3>
+        <div class="amt">$99 <small>one-time</small></div>
+        <p>A simple one-page website to get you online.</p>
+        <h4>Includes</h4>
+        <ul><li>One-page responsive website</li><li>Sections for services, about and contact</li><li>Email and WhatsApp contact buttons</li><li>Basic on-page SEO setup</li></ul>
+        <h4>Does not include</h4>
+        <ul><li class="no">Multiple pages</li><li class="no">Domain name or hosting fees</li><li class="no">Copywriting or logo design</li><li class="no">Contact form or booking system</li></ul>
+        <span class="spacer"></span>
+        <a class="btn btn-line" href="#contact">Choose Starter</a>
+      </article>
+      <article class="card price hot">
+        <span class="flag">Most complete fixed package</span>
+        <h3>Professional</h3>
+        <div class="amt">$149 <small>one-time</small></div>
+        <p>A fuller site for companies with several services.</p>
+        <h4>Includes</h4>
+        <ul><li>Everything in Starter</li><li>Extra sections such as service details, areas covered and FAQ</li><li>Custom styling to match your brand colours</li><li>Expanded on-page SEO setup</li></ul>
+        <h4>Does not include</h4>
+        <ul><li class="no">Domain name or hosting fees</li><li class="no">Ongoing maintenance</li><li class="no">Online payments or booking system</li><li class="no">Ongoing SEO or ad management</li></ul>
+        <span class="spacer"></span>
+        <a class="btn btn-main" href="#contact">Choose Professional</a>
+      </article>
+      <article class="card price">
+        <h3>Custom</h3>
+        <div class="amt" style="font-size:1.7rem;padding:10px 0">Contact for quote</div>
+        <p>For projects that need more than the fixed packages.</p>
+        <h4>May cover</h4>
+        <ul><li>Redesign of an existing website</li><li>More pages or special features</li><li>Specific requests you describe to us</li></ul>
+        <h4>Note</h4>
+        <ul><li class="no">Scope and price are agreed in writing before work starts</li></ul>
+        <span class="spacer"></span>
+        <a class="btn btn-line" href="#contact">Request a quote</a>
+      </article>
+    </div>
+    <p class="fine">Package contents above are our current outline and can be adjusted before launch. Any third-party costs, such as a domain name or hosting, are separate and paid by you. Final scope is confirmed with you before work begins.</p>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>Our development process</h2>
+    <p class="lead">A straightforward path from first message to a live website.</p>
+    <ol class="steps">
+      <li><h3>Discover</h3><p>You tell us about your business, services and what you want customers to do.</p></li>
+      <li><h3>Plan</h3><p>We agree the package, pages and content you will provide.</p></li>
+      <li><h3>Design and build</h3><p>We design the layout and build it with fast, responsive code.</p></li>
+      <li><h3>Review</h3><p>You check the site and we make agreed adjustments.</p></li>
+      <li><h3>Launch</h3><p>We help you publish the site and test that links and contact buttons work.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <p class="lead">Quick answers before you get in touch.</p>
+    <div class="faq">
+      <details><summary>Who do you work with?</summary><p>We focus on small cleaning companies, mainly in the USA and UK. We work remotely.</p></details>
+      <details><summary>What does the $99 Starter package include?</summary><p>A one-page responsive website with services, about and contact sections, email and WhatsApp buttons, and basic on-page SEO. See the pricing section for the full list of inclusions and exclusions.</p></details>
+      <details><summary>Are domain and hosting included?</summary><p>No. A domain name and hosting are separate costs paid to the provider you choose. We can explain your options, including free static hosting such as GitHub Pages.</p></details>
+      <details><summary>Will my website work on mobile?</summary><p>Yes. Every website we build is designed to work on phones, tablets and desktop screens.</p></details>
+      <details><summary>Can you redesign my current website?</summary><p>Yes. Contact us with your current website address and what you would like to change, and we will provide a quote.</p></details>
+      <details><summary>Do you guarantee search rankings?</summary><p>No. Nobody can honestly guarantee rankings. Our basic on-page SEO sets up titles, descriptions and structure so your site is easier for search engines to understand.</p></details>
+      <details><summary>Are the portfolio projects real clients?</summary><p>No. They are fictional demonstrations created to show our design style.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk about your website</h2>
+    <p class="lead">Message us by email or WhatsApp with your business name and the package you are interested in.</p>
+    <div class="cbox">
+      <div class="cb"><h3>Email</h3><p id="emailText">raufahmed5500@gmail.com</p><a class="btn btn-main" id="emailBtn" href="mailto:raufahmed5500@gmail.com?subject=Website%20enquiry">Send an email</a></div>
+      <div class="cb"><h3>WhatsApp</h3><p>Start a chat with a pre-written message.</p><a class="btn btn-ghost" id="waBtn" href="https://wa.me/923122549076" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div>
+    </div>
+    <p class="setup">Contact details are configured for Cleanova Digital.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h3>Cleanova Digital</h3><p>Your Business. Our Digital Touch.</p><p style="margin-top:10px">Website design and development for small cleaning companies in the USA and UK.</p></div>
+      <div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#pricing">Pricing</a></li></ul></div>
+      <div><h3>More</h3><ul><li><a href="#process">Process</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="#home">Back to top</a></li></ul></div>
+    </div>
+    <p class="legal">&copy; <span id="year">2026</span> Cleanova Digital. Portfolio projects are fictional demonstrations.</p>
+  </div>
+</footer>
+
+<script>
+/* ===== CONFIG: edit these before publishing ===== */
+var CONFIG = {
+  email: "raufahmed5500@gmail.com",          /* your real email address */
+  whatsapp: "923122549076",                /* country code + number, digits only, no + or spaces */
+  waMessage: "Hello Cleanova Digital, I would like to ask about a website for my cleaning company."
+};
+/* ================================================= */
+
+(function () {
+  var emailBtn = document.getElementById("emailBtn");
+  var emailText = document.getElementById("emailText");
+  var waBtn = document.getElementById("waBtn");
+  emailBtn.href = "mailto:" + CONFIG.email + "?subject=" + encodeURIComponent("Website enquiry");
+  emailText.textContent = CONFIG.email;
+  waBtn.href = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(CONFIG.waMessage);
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  var burger = document.getElementById("burger");
+  var menu = document.getElementById("menu");
+  function setMenu(open) {
+    menu.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  }
+  burger.addEventListener("click", function () {
+    setMenu(burger.getAttribute("aria-expanded") !== "true");
+  });
+  menu.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") setMenu(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") { setMenu(false); burger.focus(); }
+  });
+})();
+</script>
+</body>
+</html>
